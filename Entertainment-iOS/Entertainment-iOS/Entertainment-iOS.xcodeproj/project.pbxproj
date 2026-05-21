@@ -1,0 +1,607 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DCD9D6762F9CDAE600CF2EC7 /* ExternalLibraries in Frameworks */ = {isa = PBXBuildFile; productRef = DCD9D6752F9CDAE600CF2EC7 /* ExternalLibraries */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DC5DA26C2F9C8DCE00DAA3FA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC5DA2532F9C8DCB00DAA3FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC5DA25A2F9C8DCB00DAA3FA;
+			remoteInfo = "Entertainment-iOS";
+		};
+		DC5DA2762F9C8DCE00DAA3FA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC5DA2532F9C8DCB00DAA3FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC5DA25A2F9C8DCB00DAA3FA;
+			remoteInfo = "Entertainment-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DC5DA25B2F9C8DCB00DAA3FA /* Entertainment-iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Entertainment-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC5DA26B2F9C8DCE00DAA3FA /* Entertainment-iOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Entertainment-iOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC5DA2752F9C8DCE00DAA3FA /* Entertainment-iOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Entertainment-iOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DCC8DCD62FA0E2C5009B498E /* Exceptions for "Entertainment-iOS" folder in "Entertainment-iOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DC5DA25A2F9C8DCB00DAA3FA /* Entertainment-iOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DC5DA25D2F9C8DCB00DAA3FA /* Entertainment-iOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DCC8DCD62FA0E2C5009B498E /* Exceptions for "Entertainment-iOS" folder in "Entertainment-iOS" target */,
+			);
+			path = "Entertainment-iOS";
+			sourceTree = "<group>";
+		};
+		DC5DA26E2F9C8DCE00DAA3FA /* Entertainment-iOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Entertainment-iOSTests";
+			sourceTree = "<group>";
+		};
+		DC5DA2782F9C8DCE00DAA3FA /* Entertainment-iOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Entertainment-iOSUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DC5DA2582F9C8DCB00DAA3FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DCD9D6762F9CDAE600CF2EC7 /* ExternalLibraries in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC5DA2682F9C8DCE00DAA3FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC5DA2722F9C8DCE00DAA3FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DC5DA2522F9C8DCB00DAA3FA = {
+			isa = PBXGroup;
+			children = (
+				DC5DA25D2F9C8DCB00DAA3FA /* Entertainment-iOS */,
+				DC5DA26E2F9C8DCE00DAA3FA /* Entertainment-iOSTests */,
+				DC5DA2782F9C8DCE00DAA3FA /* Entertainment-iOSUITests */,
+				DCA1787D2F9CAE5400F3B6E0 /* Frameworks */,
+				DC5DA25C2F9C8DCB00DAA3FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DC5DA25C2F9C8DCB00DAA3FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC5DA25B2F9C8DCB00DAA3FA /* Entertainment-iOS.app */,
+				DC5DA26B2F9C8DCE00DAA3FA /* Entertainment-iOSTests.xctest */,
+				DC5DA2752F9C8DCE00DAA3FA /* Entertainment-iOSUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DCA1787D2F9CAE5400F3B6E0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DC5DA25A2F9C8DCB00DAA3FA /* Entertainment-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC5DA27F2F9C8DCE00DAA3FA /* Build configuration list for PBXNativeTarget "Entertainment-iOS" */;
+			buildPhases = (
+				DC5DA2572F9C8DCB00DAA3FA /* Sources */,
+				DC5DA2582F9C8DCB00DAA3FA /* Frameworks */,
+				DC5DA2592F9C8DCB00DAA3FA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DC5DA25D2F9C8DCB00DAA3FA /* Entertainment-iOS */,
+			);
+			name = "Entertainment-iOS";
+			packageProductDependencies = (
+				DCD9D6752F9CDAE600CF2EC7 /* ExternalLibraries */,
+			);
+			productName = "Entertainment-iOS";
+			productReference = DC5DA25B2F9C8DCB00DAA3FA /* Entertainment-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DC5DA26A2F9C8DCE00DAA3FA /* Entertainment-iOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC5DA2822F9C8DCE00DAA3FA /* Build configuration list for PBXNativeTarget "Entertainment-iOSTests" */;
+			buildPhases = (
+				DC5DA2672F9C8DCE00DAA3FA /* Sources */,
+				DC5DA2682F9C8DCE00DAA3FA /* Frameworks */,
+				DC5DA2692F9C8DCE00DAA3FA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC5DA26D2F9C8DCE00DAA3FA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DC5DA26E2F9C8DCE00DAA3FA /* Entertainment-iOSTests */,
+			);
+			name = "Entertainment-iOSTests";
+			packageProductDependencies = (
+			);
+			productName = "Entertainment-iOSTests";
+			productReference = DC5DA26B2F9C8DCE00DAA3FA /* Entertainment-iOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DC5DA2742F9C8DCE00DAA3FA /* Entertainment-iOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC5DA2852F9C8DCE00DAA3FA /* Build configuration list for PBXNativeTarget "Entertainment-iOSUITests" */;
+			buildPhases = (
+				DC5DA2712F9C8DCE00DAA3FA /* Sources */,
+				DC5DA2722F9C8DCE00DAA3FA /* Frameworks */,
+				DC5DA2732F9C8DCE00DAA3FA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC5DA2772F9C8DCE00DAA3FA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DC5DA2782F9C8DCE00DAA3FA /* Entertainment-iOSUITests */,
+			);
+			name = "Entertainment-iOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "Entertainment-iOSUITests";
+			productReference = DC5DA2752F9C8DCE00DAA3FA /* Entertainment-iOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC5DA2532F9C8DCB00DAA3FA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					DC5DA25A2F9C8DCB00DAA3FA = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					DC5DA26A2F9C8DCE00DAA3FA = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = DC5DA25A2F9C8DCB00DAA3FA;
+					};
+					DC5DA2742F9C8DCE00DAA3FA = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = DC5DA25A2F9C8DCB00DAA3FA;
+					};
+				};
+			};
+			buildConfigurationList = DC5DA2562F9C8DCB00DAA3FA /* Build configuration list for PBXProject "Entertainment-iOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DC5DA2522F9C8DCB00DAA3FA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DC5DA25C2F9C8DCB00DAA3FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DC5DA25A2F9C8DCB00DAA3FA /* Entertainment-iOS */,
+				DC5DA26A2F9C8DCE00DAA3FA /* Entertainment-iOSTests */,
+				DC5DA2742F9C8DCE00DAA3FA /* Entertainment-iOSUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DC5DA2592F9C8DCB00DAA3FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC5DA2692F9C8DCE00DAA3FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC5DA2732F9C8DCE00DAA3FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC5DA2572F9C8DCB00DAA3FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC5DA2672F9C8DCE00DAA3FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC5DA2712F9C8DCE00DAA3FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DC5DA26D2F9C8DCE00DAA3FA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC5DA25A2F9C8DCB00DAA3FA /* Entertainment-iOS */;
+			targetProxy = DC5DA26C2F9C8DCE00DAA3FA /* PBXContainerItemProxy */;
+		};
+		DC5DA2772F9C8DCE00DAA3FA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC5DA25A2F9C8DCB00DAA3FA /* Entertainment-iOS */;
+			targetProxy = DC5DA2762F9C8DCE00DAA3FA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DC5DA27D2F9C8DCE00DAA3FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DC5DA27E2F9C8DCE00DAA3FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DC5DA2802F9C8DCE00DAA3FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Entertainment-iOS/Entertainment-iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Entertainment-iOS/Preview Content\"";
+				DEVELOPMENT_TEAM = J25499KH5D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Entertainment-iOS/Info.plist";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "需要访问局域网以寻找您的 Mac 存储设备";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DC5DA2812F9C8DCE00DAA3FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Entertainment-iOS/Entertainment-iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Entertainment-iOS/Preview Content\"";
+				DEVELOPMENT_TEAM = J25499KH5D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Entertainment-iOS/Info.plist";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "需要访问局域网以寻找您的 Mac 存储设备";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DC5DA2832F9C8DCE00DAA3FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-iOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Entertainment-iOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Entertainment-iOS";
+			};
+			name = Debug;
+		};
+		DC5DA2842F9C8DCE00DAA3FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-iOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Entertainment-iOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Entertainment-iOS";
+			};
+			name = Release;
+		};
+		DC5DA2862F9C8DCE00DAA3FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-iOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Entertainment-iOS";
+			};
+			name = Debug;
+		};
+		DC5DA2872F9C8DCE00DAA3FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-iOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Entertainment-iOS";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DC5DA2562F9C8DCB00DAA3FA /* Build configuration list for PBXProject "Entertainment-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC5DA27D2F9C8DCE00DAA3FA /* Debug */,
+				DC5DA27E2F9C8DCE00DAA3FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC5DA27F2F9C8DCE00DAA3FA /* Build configuration list for PBXNativeTarget "Entertainment-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC5DA2802F9C8DCE00DAA3FA /* Debug */,
+				DC5DA2812F9C8DCE00DAA3FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC5DA2822F9C8DCE00DAA3FA /* Build configuration list for PBXNativeTarget "Entertainment-iOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC5DA2832F9C8DCE00DAA3FA /* Debug */,
+				DC5DA2842F9C8DCE00DAA3FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC5DA2852F9C8DCE00DAA3FA /* Build configuration list for PBXNativeTarget "Entertainment-iOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC5DA2862F9C8DCE00DAA3FA /* Debug */,
+				DC5DA2872F9C8DCE00DAA3FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DCD9D6752F9CDAE600CF2EC7 /* ExternalLibraries */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ExternalLibraries;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DC5DA2532F9C8DCB00DAA3FA /* Project object */;
+}

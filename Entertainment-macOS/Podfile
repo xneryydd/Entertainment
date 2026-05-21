@@ -1,0 +1,30 @@
+# Uncomment the next line to define a global platform for your project
+platform :osx, '10.15' # 建议明确指定 macOS 版本
+
+target 'Entertainment-macOS' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+
+  pod 'GCDWebServer', '~> 3.0'
+  pod 'GCDWebServer/WebDAV', '~> 3.0' 
+  
+
+  pod 'Masonry'
+
+  post_install do |installer|
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+        # 关闭“Framework Header 中禁止使用双引号”的警告/错误
+        config.build_settings['CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER'] = 'NO'
+      end
+    end
+  end
+
+  target 'Entertainment-macOSTests' do
+    inherit! :search_paths
+  end
+
+  target 'Entertainment-macOSUITests' do
+  end
+end

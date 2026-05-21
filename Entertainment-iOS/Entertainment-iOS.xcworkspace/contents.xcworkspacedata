@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:Entertainment-iOS/ExternalLibraries">
+   </FileRef>
+   <FileRef
+      location = "container:Entertainment-iOS/Entertainment-iOS.xcodeproj">
+   </FileRef>
+</Workspace>

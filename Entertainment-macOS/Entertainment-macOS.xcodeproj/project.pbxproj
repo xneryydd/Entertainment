@@ -1,0 +1,710 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1931051455D5779D951B50FD /* Pods_Entertainment_macOSTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6884C9BB79BDCB4C61C86C1A /* Pods_Entertainment_macOSTests.framework */; };
+		329FC6A864BF1A54C984BBCC /* Pods_Entertainment_macOS_Entertainment_macOSUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5FA740F2614ED749A79FB8A4 /* Pods_Entertainment_macOS_Entertainment_macOSUITests.framework */; };
+		8B5149BD0E4AB45EF55766A7 /* Pods_Entertainment_macOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 24AFD9BB39FBB2872BD826EC /* Pods_Entertainment_macOS.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DCB9C7F02FA4899400408A5A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DCB9C7D22FA4899200408A5A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DCB9C7D92FA4899200408A5A;
+			remoteInfo = "Entertainment-macOS";
+		};
+		DCB9C7FA2FA4899400408A5A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DCB9C7D22FA4899200408A5A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DCB9C7D92FA4899200408A5A;
+			remoteInfo = "Entertainment-macOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		10F85A1DC6053653F3CAD4B2 /* Pods-Entertainment-macOSTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Entertainment-macOSTests.release.xcconfig"; path = "Target Support Files/Pods-Entertainment-macOSTests/Pods-Entertainment-macOSTests.release.xcconfig"; sourceTree = "<group>"; };
+		15D91A02AF4F8A93A683BBBB /* Pods-Entertainment-macOS.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Entertainment-macOS.release.xcconfig"; path = "Target Support Files/Pods-Entertainment-macOS/Pods-Entertainment-macOS.release.xcconfig"; sourceTree = "<group>"; };
+		24AFD9BB39FBB2872BD826EC /* Pods_Entertainment_macOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Entertainment_macOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E6FE752753D9C0DBB3F50B7 /* Pods-Entertainment-macOS.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Entertainment-macOS.debug.xcconfig"; path = "Target Support Files/Pods-Entertainment-macOS/Pods-Entertainment-macOS.debug.xcconfig"; sourceTree = "<group>"; };
+		4A4E961A5FF71E48F01AC6ED /* Pods-Entertainment-macOSTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Entertainment-macOSTests.debug.xcconfig"; path = "Target Support Files/Pods-Entertainment-macOSTests/Pods-Entertainment-macOSTests.debug.xcconfig"; sourceTree = "<group>"; };
+		546E63639547DFF51AD56070 /* Pods-Entertainment-macOS-Entertainment-macOSUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Entertainment-macOS-Entertainment-macOSUITests.release.xcconfig"; path = "Target Support Files/Pods-Entertainment-macOS-Entertainment-macOSUITests/Pods-Entertainment-macOS-Entertainment-macOSUITests.release.xcconfig"; sourceTree = "<group>"; };
+		5FA740F2614ED749A79FB8A4 /* Pods_Entertainment_macOS_Entertainment_macOSUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Entertainment_macOS_Entertainment_macOSUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6884C9BB79BDCB4C61C86C1A /* Pods_Entertainment_macOSTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Entertainment_macOSTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E86F7079A1247CAC8C52705 /* Pods-Entertainment-macOS-Entertainment-macOSUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Entertainment-macOS-Entertainment-macOSUITests.debug.xcconfig"; path = "Target Support Files/Pods-Entertainment-macOS-Entertainment-macOSUITests/Pods-Entertainment-macOS-Entertainment-macOSUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		DCB9C7DA2FA4899200408A5A /* Entertainment-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Entertainment-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCB9C7EF2FA4899400408A5A /* Entertainment-macOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Entertainment-macOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCB9C7F92FA4899400408A5A /* Entertainment-macOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Entertainment-macOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DCB9C89D2FA48F3B00408A5A /* Exceptions for "Entertainment-macOS" folder in "Entertainment-macOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DCB9C7D92FA4899200408A5A /* Entertainment-macOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DCB9C7DC2FA4899200408A5A /* Entertainment-macOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DCB9C89D2FA48F3B00408A5A /* Exceptions for "Entertainment-macOS" folder in "Entertainment-macOS" target */,
+			);
+			path = "Entertainment-macOS";
+			sourceTree = "<group>";
+		};
+		DCB9C7F22FA4899400408A5A /* Entertainment-macOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Entertainment-macOSTests";
+			sourceTree = "<group>";
+		};
+		DCB9C7FC2FA4899400408A5A /* Entertainment-macOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Entertainment-macOSUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DCB9C7D72FA4899200408A5A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B5149BD0E4AB45EF55766A7 /* Pods_Entertainment_macOS.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCB9C7EC2FA4899400408A5A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1931051455D5779D951B50FD /* Pods_Entertainment_macOSTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCB9C7F62FA4899400408A5A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				329FC6A864BF1A54C984BBCC /* Pods_Entertainment_macOS_Entertainment_macOSUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B6BF364FA39A4D602EDD07D1 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2E6FE752753D9C0DBB3F50B7 /* Pods-Entertainment-macOS.debug.xcconfig */,
+				15D91A02AF4F8A93A683BBBB /* Pods-Entertainment-macOS.release.xcconfig */,
+				6E86F7079A1247CAC8C52705 /* Pods-Entertainment-macOS-Entertainment-macOSUITests.debug.xcconfig */,
+				546E63639547DFF51AD56070 /* Pods-Entertainment-macOS-Entertainment-macOSUITests.release.xcconfig */,
+				4A4E961A5FF71E48F01AC6ED /* Pods-Entertainment-macOSTests.debug.xcconfig */,
+				10F85A1DC6053653F3CAD4B2 /* Pods-Entertainment-macOSTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		DBDEBC41B8C8E778C5BF04B8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				24AFD9BB39FBB2872BD826EC /* Pods_Entertainment_macOS.framework */,
+				5FA740F2614ED749A79FB8A4 /* Pods_Entertainment_macOS_Entertainment_macOSUITests.framework */,
+				6884C9BB79BDCB4C61C86C1A /* Pods_Entertainment_macOSTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DCB9C7D12FA4899200408A5A = {
+			isa = PBXGroup;
+			children = (
+				DCB9C7DC2FA4899200408A5A /* Entertainment-macOS */,
+				DCB9C7F22FA4899400408A5A /* Entertainment-macOSTests */,
+				DCB9C7FC2FA4899400408A5A /* Entertainment-macOSUITests */,
+				DCB9C7DB2FA4899200408A5A /* Products */,
+				B6BF364FA39A4D602EDD07D1 /* Pods */,
+				DBDEBC41B8C8E778C5BF04B8 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		DCB9C7DB2FA4899200408A5A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DCB9C7DA2FA4899200408A5A /* Entertainment-macOS.app */,
+				DCB9C7EF2FA4899400408A5A /* Entertainment-macOSTests.xctest */,
+				DCB9C7F92FA4899400408A5A /* Entertainment-macOSUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DCB9C7D92FA4899200408A5A /* Entertainment-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCB9C8032FA4899400408A5A /* Build configuration list for PBXNativeTarget "Entertainment-macOS" */;
+			buildPhases = (
+				FBA80A3BFED03D3520C6DB50 /* [CP] Check Pods Manifest.lock */,
+				DCB9C7D62FA4899200408A5A /* Sources */,
+				DCB9C7D72FA4899200408A5A /* Frameworks */,
+				DCB9C7D82FA4899200408A5A /* Resources */,
+				2830ECADDE262D04BA4ACCCB /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DCB9C7DC2FA4899200408A5A /* Entertainment-macOS */,
+			);
+			name = "Entertainment-macOS";
+			productName = "Entertainment-macOS";
+			productReference = DCB9C7DA2FA4899200408A5A /* Entertainment-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DCB9C7EE2FA4899400408A5A /* Entertainment-macOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCB9C8062FA4899400408A5A /* Build configuration list for PBXNativeTarget "Entertainment-macOSTests" */;
+			buildPhases = (
+				653D945AE2DFAB6BB8392DEB /* [CP] Check Pods Manifest.lock */,
+				DCB9C7EB2FA4899400408A5A /* Sources */,
+				DCB9C7EC2FA4899400408A5A /* Frameworks */,
+				DCB9C7ED2FA4899400408A5A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCB9C7F12FA4899400408A5A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DCB9C7F22FA4899400408A5A /* Entertainment-macOSTests */,
+			);
+			name = "Entertainment-macOSTests";
+			productName = "Entertainment-macOSTests";
+			productReference = DCB9C7EF2FA4899400408A5A /* Entertainment-macOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DCB9C7F82FA4899400408A5A /* Entertainment-macOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCB9C8092FA4899400408A5A /* Build configuration list for PBXNativeTarget "Entertainment-macOSUITests" */;
+			buildPhases = (
+				2CB0A835A57C49CA541C4CEA /* [CP] Check Pods Manifest.lock */,
+				DCB9C7F52FA4899400408A5A /* Sources */,
+				DCB9C7F62FA4899400408A5A /* Frameworks */,
+				DCB9C7F72FA4899400408A5A /* Resources */,
+				0103E5BD17A97A508E180C0D /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCB9C7FB2FA4899400408A5A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DCB9C7FC2FA4899400408A5A /* Entertainment-macOSUITests */,
+			);
+			name = "Entertainment-macOSUITests";
+			productName = "Entertainment-macOSUITests";
+			productReference = DCB9C7F92FA4899400408A5A /* Entertainment-macOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DCB9C7D22FA4899200408A5A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					DCB9C7D92FA4899200408A5A = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					DCB9C7EE2FA4899400408A5A = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = DCB9C7D92FA4899200408A5A;
+					};
+					DCB9C7F82FA4899400408A5A = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = DCB9C7D92FA4899200408A5A;
+					};
+				};
+			};
+			buildConfigurationList = DCB9C7D52FA4899200408A5A /* Build configuration list for PBXProject "Entertainment-macOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DCB9C7D12FA4899200408A5A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DCB9C7DB2FA4899200408A5A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DCB9C7D92FA4899200408A5A /* Entertainment-macOS */,
+				DCB9C7EE2FA4899400408A5A /* Entertainment-macOSTests */,
+				DCB9C7F82FA4899400408A5A /* Entertainment-macOSUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DCB9C7D82FA4899200408A5A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCB9C7ED2FA4899400408A5A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCB9C7F72FA4899400408A5A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0103E5BD17A97A508E180C0D /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Entertainment-macOS-Entertainment-macOSUITests/Pods-Entertainment-macOS-Entertainment-macOSUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Entertainment-macOS-Entertainment-macOSUITests/Pods-Entertainment-macOS-Entertainment-macOSUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Entertainment-macOS-Entertainment-macOSUITests/Pods-Entertainment-macOS-Entertainment-macOSUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		2830ECADDE262D04BA4ACCCB /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Entertainment-macOS/Pods-Entertainment-macOS-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Entertainment-macOS/Pods-Entertainment-macOS-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Entertainment-macOS/Pods-Entertainment-macOS-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		2CB0A835A57C49CA541C4CEA /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Entertainment-macOS-Entertainment-macOSUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		653D945AE2DFAB6BB8392DEB /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Entertainment-macOSTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FBA80A3BFED03D3520C6DB50 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Entertainment-macOS-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DCB9C7D62FA4899200408A5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCB9C7EB2FA4899400408A5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCB9C7F52FA4899400408A5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DCB9C7F12FA4899400408A5A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DCB9C7D92FA4899200408A5A /* Entertainment-macOS */;
+			targetProxy = DCB9C7F02FA4899400408A5A /* PBXContainerItemProxy */;
+		};
+		DCB9C7FB2FA4899400408A5A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DCB9C7D92FA4899200408A5A /* Entertainment-macOS */;
+			targetProxy = DCB9C7FA2FA4899400408A5A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DCB9C8012FA4899400408A5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		DCB9C8022FA4899400408A5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DCB9C8042FA4899400408A5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2E6FE752753D9C0DBB3F50B7 /* Pods-Entertainment-macOS.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Entertainment-macOS/Entertainment_macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Entertainment-macOS/Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "需要访问局域网以发现并同步 iOS 设备上的媒体文件。";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-macOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		DCB9C8052FA4899400408A5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 15D91A02AF4F8A93A683BBBB /* Pods-Entertainment-macOS.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Entertainment-macOS/Entertainment_macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Entertainment-macOS/Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "需要访问局域网以发现并同步 iOS 设备上的媒体文件。";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-macOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		DCB9C8072FA4899400408A5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4A4E961A5FF71E48F01AC6ED /* Pods-Entertainment-macOSTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-macOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Entertainment-macOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Entertainment-macOS";
+			};
+			name = Debug;
+		};
+		DCB9C8082FA4899400408A5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 10F85A1DC6053653F3CAD4B2 /* Pods-Entertainment-macOSTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-macOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Entertainment-macOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Entertainment-macOS";
+			};
+			name = Release;
+		};
+		DCB9C80A2FA4899400408A5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6E86F7079A1247CAC8C52705 /* Pods-Entertainment-macOS-Entertainment-macOSUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-macOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_TARGET_NAME = "Entertainment-macOS";
+			};
+			name = Debug;
+		};
+		DCB9C80B2FA4899400408A5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 546E63639547DFF51AD56070 /* Pods-Entertainment-macOS-Entertainment-macOSUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J25499KH5D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "yyddxner.Entertainment-macOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_TARGET_NAME = "Entertainment-macOS";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DCB9C7D52FA4899200408A5A /* Build configuration list for PBXProject "Entertainment-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCB9C8012FA4899400408A5A /* Debug */,
+				DCB9C8022FA4899400408A5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DCB9C8032FA4899400408A5A /* Build configuration list for PBXNativeTarget "Entertainment-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCB9C8042FA4899400408A5A /* Debug */,
+				DCB9C8052FA4899400408A5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DCB9C8062FA4899400408A5A /* Build configuration list for PBXNativeTarget "Entertainment-macOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCB9C8072FA4899400408A5A /* Debug */,
+				DCB9C8082FA4899400408A5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DCB9C8092FA4899400408A5A /* Build configuration list for PBXNativeTarget "Entertainment-macOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCB9C80A2FA4899400408A5A /* Debug */,
+				DCB9C80B2FA4899400408A5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DCB9C7D22FA4899200408A5A /* Project object */;
+}
